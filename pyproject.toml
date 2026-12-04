@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "school-energy-optimization"
+version = "0.1.0"
+description = "Day-ahead energy scheduling for a school energy community"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyomo>=6.10,<7",
+    "highspy>=1.12,<2",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<4",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+school-energy = "school_energy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

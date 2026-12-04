@@ -1,0 +1,42 @@
+# Values carried over from the integrated pricing model. All settings are optional.
+[tariff]
+g21_base_eur_kwh = 0.115
+g22_base_eur_kwh = 0.110
+g21_fixed_eur_month = 3.50
+g22_fixed_eur_month = 12.00
+g22_demand_eur_kw_month = 2.20
+g22_sf_threshold = 0.20
+demand_peak_scope = "g22_aggregate"
+network_eur_kwh = 0.042
+renewables_eur_kwh = 0.025
+other_eur_kwh = 0.008
+export_dam_factor = 0.95
+fluctuation_factor = 1.16
+dam_lower_eur_kwh = 0.085
+dam_upper_eur_kwh = 0.095
+dam_previous_month_eur_kwh = 0.092
+dam_two_months_ago_eur_kwh = 0.088
+
+[battery]
+minimum_kwh = 50
+maximum_kwh = 500
+initial_kwh = 250
+power_kw = 150
+charge_efficiency = 0.95
+discharge_efficiency = 0.95
+
+[operation]
+import_limit_kw = 2000
+export_limit_kw = 1500
+temperature_band_c = 2
+outdoor_co2_ppm = 420
+fan_removal_ppm_h = 600
+hvac_ramp_per_hour = 0.5
+lighting_min_partial = 0.40
+lighting_min_full = 0.65
+discomfort_weight = 5
+community_peak_weight = 0.5
+emissions_weight = 0.30
+unserved_penalty = 20000
+temperature_slack_penalty = 50
+co2_slack_penalty = 0.25
